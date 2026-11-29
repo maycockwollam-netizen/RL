@@ -8,7 +8,8 @@ set -e
 cd "$(dirname "$0")"
 
 echo "== [1/5] Cài Java 21 (neu chua co) =="
-if ! command -v java >/dev/null || java -version 2>&1 | grep -q "version \"1\."; then
+if ! command -v java >/dev/null || java -version 2>&1 | awk -F'"' '/version/ {split($2,v,"."); if (v[1] < 21) exit 0; exit 1}'; then
+  echo "   (thread Java >=21, cai openjdk-21...)"
   apt-get update -qq && apt-get install -y -qq openjdk-21-jre-headless
 fi
 java -version
