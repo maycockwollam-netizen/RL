@@ -47,3 +47,4 @@ Obs/action/reward của từng skill: xem `skillenv/dodge_registry.json` (nếu 
 3. **Explosion/Environment còn sơ bộ** (điểm thấp) — sẽ nâng cấp V2 như nhóm kia khi làm tiếp.
 
 4. `skillenv/` vẫn giữ nguyên (code + thí nghiệm + registry); **`PPO/` là kho model chính thức**.
+> 📂 **Mỗi thư mục skill có `README.md` riêng** (chỉ số chi tiết + hướng cải thiện).
