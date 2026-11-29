@@ -1,0 +1,13 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "RLSteve Test RP",
+    "description": "Resource pack test cho RL bot - cai vao Minecraft mobile",
+    "uuid": "2f3e5c1a-9b01-4f6e-8c2a-7d1e0b4a9f8c",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    { "type": "resources", "uuid": "7a1c4d2e-3f40-4b8a-9e56-0a1b2c3d4e5f", "version": [1, 0, 0] }
+  ]
+}
