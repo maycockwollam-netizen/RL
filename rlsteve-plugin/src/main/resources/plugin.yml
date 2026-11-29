@@ -1,0 +1,14 @@
+name: RLSteve
+version: 0.1.0
+main: com.rlsteve.RLStevePlugin
+api-version: '1.21'
+author: OpenHands
+description: RL Steve - a reinforcement-learning agent that learns Minecraft survival crafting.
+commands:
+  rl:
+    description: Control the RL Steve trainer.
+    usage: /rl <start|stop|status|reset>
+    permission: rlsteve.admin
+permissions:
+  rlsteve.admin:
+    default: op

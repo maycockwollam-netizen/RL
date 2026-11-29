@@ -1,0 +1,38 @@
+[
+  {
+    "updates": 20000000,
+    "episodes": 943669,
+    "pick_rate": 0.9998717770743767,
+    "elapsed": 78.9
+  },
+  {
+    "updates": 40000000,
+    "episodes": 1910551,
+    "pick_rate": 0.9998848499725995,
+    "elapsed": 157.6
+  },
+  {
+    "updates": 60000000,
+    "episodes": 2874608,
+    "pick_rate": 0.9998904198415923,
+    "elapsed": 236.1
+  },
+  {
+    "updates": 80000000,
+    "episodes": 3837367,
+    "pick_rate": 0.9998876834037506,
+    "elapsed": 315.3
+  },
+  {
+    "updates": 100000000,
+    "episodes": 4802140,
+    "pick_rate": 0.9998894242983336,
+    "elapsed": 394.4
+  },
+  {
+    "updates": 120000000,
+    "episodes": 5766938,
+    "pick_rate": 0.9998893693672448,
+    "elapsed": 472.9
+  }
+]
