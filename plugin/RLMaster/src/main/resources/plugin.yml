@@ -1,0 +1,14 @@
+name: RLMaster
+version: 1.0.0
+main: com.rlmaster.RlMasterPlugin
+api-version: '1.21'
+author: OpenHands
+description: RL Master - gom toan bo skill PPO da train vao 1 bo nao (Skill Library + Master Router).
+commands:
+  rlmas:
+    description: Quan ly RL Master (skill library + router)
+    usage: /rlmas <list|select|auto|infer|status>
+    permission: rlmaster.admin
+permissions:
+  rlmaster.admin:
+    default: op
