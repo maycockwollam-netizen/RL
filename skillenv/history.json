@@ -1,0 +1,20 @@
+[
+  {
+    "updates": 1500000,
+    "episodes": 43366,
+    "epsilon": 0.03,
+    "avg_ep_reward": 4702.79166499999,
+    "pick_rate": 0.9929207213024028,
+    "elapsed": 1.2,
+    "q_states": 218
+  },
+  {
+    "updates": 3000000,
+    "episodes": 100183,
+    "epsilon": 0.03,
+    "avg_ep_reward": 6228.428754999984,
+    "pick_rate": 0.9946497908826847,
+    "elapsed": 2.3,
+    "q_states": 218
+  }
+]

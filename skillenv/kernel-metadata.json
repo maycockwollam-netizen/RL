@@ -1,0 +1,10 @@
+{
+  "id": "lethipho/rlsteve-simpleenv-skills",
+  "title": "RLSteve SimpleEnv Skills",
+  "code_file": "rlsteve_skills.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "machine_shape": "NvidiaTeslaT4"
+}

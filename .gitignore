@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+node_modules/
+mineflayer/node_modules/
+target/
+*.log
+.kaggle/
+*.csv
+out/
+kaggle_out/

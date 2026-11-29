@@ -1,0 +1,23 @@
+[
+  {
+    "updates": 10000000,
+    "episodes": 117242,
+    "epsilon": 0.03,
+    "pick_rate": 0.9419320721243241,
+    "elapsed": 3.8
+  },
+  {
+    "updates": 20000000,
+    "episodes": 429509,
+    "epsilon": 0.03,
+    "pick_rate": 0.9752345119659891,
+    "elapsed": 7.1
+  },
+  {
+    "updates": 30000000,
+    "episodes": 736574,
+    "epsilon": 0.03,
+    "pick_rate": 0.9852234806007272,
+    "elapsed": 10.6
+  }
+]

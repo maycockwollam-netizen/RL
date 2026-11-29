@@ -1,0 +1,50 @@
+[
+  {
+    "iter": 5,
+    "pick_rate": 0.0,
+    "episodes": 6144,
+    "elapsed": 116.1
+  },
+  {
+    "iter": 10,
+    "pick_rate": 0.0,
+    "episodes": 12800,
+    "elapsed": 232.1
+  },
+  {
+    "iter": 15,
+    "pick_rate": 0.0,
+    "episodes": 19456,
+    "elapsed": 347.2
+  },
+  {
+    "iter": 20,
+    "pick_rate": 0.0,
+    "episodes": 26112,
+    "elapsed": 461.8
+  },
+  {
+    "iter": 25,
+    "pick_rate": 0.0,
+    "episodes": 32768,
+    "elapsed": 577.0
+  },
+  {
+    "iter": 30,
+    "pick_rate": 0.0,
+    "episodes": 38912,
+    "elapsed": 691.6
+  },
+  {
+    "iter": 35,
+    "pick_rate": 0.0,
+    "episodes": 45568,
+    "elapsed": 806.5
+  },
+  {
+    "iter": 40,
+    "pick_rate": 0.0,
+    "episodes": 52224,
+    "elapsed": 921.7
+  }
+]
