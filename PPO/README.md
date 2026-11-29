@@ -11,7 +11,7 @@ Kho model đã train (RL). Mỗi thư mục = 1 skill. Nếu skill có nhiều p
 | Dodge/Movement | `movement_v1.pt` / `movement_v2.pt` | 88.0% / 83.7% | v1: khe cố định · v2: khe ngẫu nhiên, timing |
 | Dodge/Explosion | `explosion.pt` | ~42% | creeper fuse+radius (sơ bộ) |
 | Dodge/Environment | `environment.pt` | ~9% | lava+hố (sơ bộ, cần tune) |
-| Dodge/Projectile | *(đang train)* | — | sẽ thêm |
+| Dodge/Projectile | `projectile.pt` | 90.9% | né vật bay có quỹ đạo |
 | Navigation | `nav.pt` | 99.6% | |
 | Parkour | `parkour.pt` | 96.3% | |
 | Swim | `swim.pt` | 93.0% | |
